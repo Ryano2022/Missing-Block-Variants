@@ -1,3 +1,19 @@
 {
+  "block.missingblockvariants.stone_cracked": "Cracked Stone",
+  "block.missingblockvariants.stone_chiseled": "Chiseled Stone",
+  "block.missingblockvariants.stone_wall": "Stone Wall",
+  "block.missingblockvariants.smooth_stone_cracked": "Cracked Smooth Stone",
+  "block.missingblockvariants.smooth_stone_chiseled": "Chiseled Smooth Stone",
+  "block.missingblockvariants.smooth_stone_stairs": "Smooth Stone Stairs",
+  "block.missingblockvariants.smooth_stone_wall": "Smooth Stone Wall",
+  "block.missingblockvariants.smooth_stone_pressure_plate": "Smooth Stone Pressure Plate",
+  "block.missingblockvariants.smooth_stone_button": "Smooth Stone Button",
+  "block.missingblockvariants.stone_brick_pressure_plate": "Stone Brick Pressure Plate",
+  "block.missingblockvariants.stone_brick_button": "Stone Brick Button",
+  "block.missingblockvariants.mossy_stone_bricks_cracked": "Cracked Mossy Stone Bricks",
+  "block.missingblockvariants.mossy_stone_bricks_chiseled": "Chiseled Mossy Stone Bricks",
+  "block.missingblockvariants.mossy_stone_brick_pressure_plate": "Mossy Stone Brick Pressure Plate",
+  "block.missingblockvariants.mossy_stone_brick_button": "Mossy Stone Brick Button",
+
   "creativemodetab.missingblockvariants.variant_items": "Missing Block Variants"
 }

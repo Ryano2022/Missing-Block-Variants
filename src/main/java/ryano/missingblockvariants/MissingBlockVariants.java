@@ -6,6 +6,7 @@ import net.minecraft.resources.Identifier;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+import ryano.missingblockvariants.block.ModBlocks;
 import ryano.missingblockvariants.creativemodetab.ModCreativeModeTabs;
 
 public class MissingBlockVariants implements ModInitializer {
@@ -15,6 +16,7 @@ public class MissingBlockVariants implements ModInitializer {
 	@Override
 	public void onInitialize() {
 		ModCreativeModeTabs.registerModCreativeModeTabs();
+		ModBlocks.registerModBlocks();
 	}
 
 	public static Identifier id(String path) {
