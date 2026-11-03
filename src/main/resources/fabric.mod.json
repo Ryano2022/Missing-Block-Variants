@@ -3,12 +3,12 @@
 	"id": "missingblockvariants",
 	"version": "${version}",
 	"name": "Missing Block Variants",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "This mod adds missing variants of blocks like chiseled, cracked, etc.",
 	"authors": [
-		"Me!"
+		"Ryano"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
+		"homepage": "",
 		"sources": "https://github.com/FabricMC/fabric-example-mod"
 	},
 	"license": "CC0-1.0",
