@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "missingblockvariants:block/stone_cracked"
+  }
+}

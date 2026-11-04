@@ -1,0 +1,19 @@
+{
+  "values": [
+    "missingblockvariants:stone_cracked",
+    "missingblockvariants:stone_chiseled",
+    "missingblockvariants:stone_wall",
+    "missingblockvariants:smooth_stone_cracked",
+    "missingblockvariants:smooth_stone_chiseled",
+    "missingblockvariants:smooth_stone_stairs",
+    "missingblockvariants:smooth_stone_wall",
+    "missingblockvariants:smooth_stone_pressure_plate",
+    "missingblockvariants:smooth_stone_button",
+    "missingblockvariants:stone_brick_pressure_plate",
+    "missingblockvariants:stone_brick_button",
+    "missingblockvariants:mossy_stone_bricks_cracked",
+    "missingblockvariants:mossy_stone_bricks_chiseled",
+    "missingblockvariants:mossy_stone_brick_pressure_plate",
+    "missingblockvariants:mossy_stone_brick_button"
+  ]
+}

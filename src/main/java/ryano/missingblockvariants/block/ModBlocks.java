@@ -91,6 +91,10 @@ public class ModBlocks {
                         .setId(ResourceKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(MissingBlockVariants.MOD_ID, name)))));
     }
 
+    public static ResourceKey<Block> getRK(Block block) {
+        return BuiltInRegistries.BLOCK.getResourceKey(block).get();
+    }
+
     public static void registerModBlocks() {
         MissingBlockVariants.LOGGER.info("Registering mod blocks for " + MissingBlockVariants.MOD_ID);
     }

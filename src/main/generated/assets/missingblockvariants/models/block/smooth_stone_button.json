@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "missingblockvariants:block/smooth_stone_button"
+  }
+}
