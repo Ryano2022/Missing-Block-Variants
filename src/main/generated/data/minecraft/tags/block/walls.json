@@ -1,6 +1,25 @@
 {
   "values": [
     "missingblockvariants:stone_wall",
-    "missingblockvariants:smooth_stone_wall"
+    "missingblockvariants:smooth_stone_wall",
+    "missingblockvariants:polished_granite_wall",
+    "missingblockvariants:polished_diorite_wall",
+    "missingblockvariants:polished_andesite_wall",
+    "missingblockvariants:calcite_wall",
+    "missingblockvariants:polished_calcite_wall",
+    "missingblockvariants:polished_calcite_brick_wall",
+    "missingblockvariants:smooth_stone_wall",
+    "missingblockvariants:smooth_stone_wall",
+    "missingblockvariants:deepslate_wall",
+    "missingblockvariants:smooth_sandstone_wall",
+    "missingblockvariants:smooth_red_sandstone_wall",
+    "missingblockvariants:prismarine_brick_wall",
+    "missingblockvariants:dark_prismarine_wall",
+    "missingblockvariants:basalt_wall",
+    "missingblockvariants:smooth_basalt_wall",
+    "missingblockvariants:netherrack_wall",
+    "missingblockvariants:purpur_wall",
+    "missingblockvariants:smooth_quartz_wall",
+    "missingblockvariants:quartz_brick_wall"
   ]
 }

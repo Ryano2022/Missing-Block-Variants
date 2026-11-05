@@ -94,6 +94,98 @@ public class ModBlocks {
                     .strength(0.5f)
                     .pushReaction(PushReaction.POPPED)));
 
+    // Granites
+    public static final Block POLISHED_GRANITE_WALL = registerBlock("polished_granite_wall",
+            properties -> new WallBlock(properties.strength(1.5f)
+                    .requiresCorrectToolForDrops().sound(SoundType.STONE)));
+
+    // Diorites
+    public static final Block POLISHED_DIORITE_WALL = registerBlock("polished_diorite_wall",
+            properties -> new WallBlock(properties.strength(1.5f)
+                    .requiresCorrectToolForDrops().sound(SoundType.STONE)));
+
+    // Andesites
+    public static final Block POLISHED_ANDESITE_WALL = registerBlock("polished_andesite_wall",
+            properties -> new WallBlock(properties.strength(1.5f)
+                    .requiresCorrectToolForDrops().sound(SoundType.STONE)));
+
+    // Calcites
+    public static final Block CALCITE_WALL = registerBlock("calcite_wall",
+            properties -> new WallBlock(properties.strength(1.5f)
+                    .requiresCorrectToolForDrops().sound(SoundType.CALCITE)));
+
+    public static final Block CALCITE_PILLAR = registerBlock("calcite_pillar",
+            properties -> new RotatedPillarBlock(properties.strength(1.5f)
+                    .requiresCorrectToolForDrops().sound(SoundType.CALCITE)));
+
+    public static final Block POLISHED_CALCITE = registerBlock("polished_calcite",
+            properties -> new Block(properties.strength(1.5f)
+                    .requiresCorrectToolForDrops().sound(SoundType.CALCITE)));
+
+    public static final Block POLISHED_CALCITE_WALL = registerBlock("polished_calcite_wall",
+            properties -> new WallBlock(properties.strength(1.5f)
+                    .requiresCorrectToolForDrops().sound(SoundType.CALCITE)));
+
+    public static final Block POLISHED_CALCITE_BRICKS = registerBlock("polished_calcite_bricks",
+            properties -> new Block(properties.strength(1.5f)
+                    .requiresCorrectToolForDrops().sound(SoundType.CALCITE)));
+
+    public static final Block POLISHED_CALCITE_BRICK_WALL = registerBlock("polished_calcite_brick_wall",
+            properties -> new WallBlock(properties.strength(1.5f)
+                    .requiresCorrectToolForDrops().sound(SoundType.STONE)));
+
+    // Deepslates
+    public static final Block DEEPSLATE_WALL = registerBlock("deepslate_wall",
+            properties -> new WallBlock(properties.strength(1.5f)
+                    .requiresCorrectToolForDrops().sound(SoundType.DEEPSLATE)));
+
+    // Sandstones
+    public static final Block SMOOTH_SANDSTONE_WALL = registerBlock("smooth_sandstone_wall",
+            properties -> new WallBlock(properties.strength(1.5f)
+                    .requiresCorrectToolForDrops().sound(SoundType.STONE)));
+
+    // Red Sandstones
+    public static final Block SMOOTH_RED_SANDSTONE_WALL = registerBlock("smooth_red_sandstone_wall",
+            properties -> new WallBlock(properties.strength(1.5f)
+                    .requiresCorrectToolForDrops().sound(SoundType.STONE)));
+
+    // Prismarines
+    public static final Block PRISMARINE_BRICK_WALL = registerBlock("prismarine_brick_wall",
+            properties -> new WallBlock(properties.strength(1.5f)
+                    .requiresCorrectToolForDrops().sound(SoundType.STONE)));
+
+    public static final Block DARK_PRISMARINE_WALL = registerBlock("dark_prismarine_wall",
+            properties -> new WallBlock(properties.strength(1.5f)
+                    .requiresCorrectToolForDrops().sound(SoundType.STONE)));
+
+    // Basalts
+    public static final Block BASALT_WALL = registerBlock("basalt_wall",
+            properties -> new WallBlock(properties.strength(1.5f)
+                    .requiresCorrectToolForDrops().sound(SoundType.BASALT)));
+
+    public static final Block SMOOTH_BASALT_WALL = registerBlock("smooth_basalt_wall",
+            properties -> new WallBlock(properties.strength(1.5f)
+                    .requiresCorrectToolForDrops().sound(SoundType.BASALT)));
+
+    // Netherracks
+    public static final Block NETHERRACK_WALL = registerBlock("netherrack_wall",
+            properties -> new WallBlock(properties.strength(1.5f)
+                    .requiresCorrectToolForDrops().sound(SoundType.NETHERRACK)));
+
+    // Purpurs
+    public static final Block PURPUR_WALL = registerBlock("purpur_wall",
+            properties -> new WallBlock(properties.strength(1.5f)
+                    .requiresCorrectToolForDrops().sound(SoundType.STONE)));
+
+    // Quartz
+    public static final Block SMOOTH_QUARTZ_WALL = registerBlock("smooth_quartz_wall",
+            properties -> new WallBlock(properties.strength(1.5f)
+                    .requiresCorrectToolForDrops().sound(SoundType.STONE)));
+
+    public static final Block QUARTZ_BRICK_WALL = registerBlock("quartz_brick_wall",
+            properties -> new WallBlock(properties.strength(1.5f)
+                    .requiresCorrectToolForDrops().sound(SoundType.STONE)));
+
     private static Block registerBlock(String name, Function<BlockBehaviour.Properties, Block> function) {
         Block toRegister = function.apply(BlockBehaviour.Properties.of().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MissingBlockVariants.MOD_ID, name))));
         registerBlockItem(name, toRegister);
