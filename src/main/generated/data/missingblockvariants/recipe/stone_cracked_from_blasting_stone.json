@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:blasting",
+  "category": "blocks",
+  "cookingtime": 100,
+  "experience": 0.1,
+  "group": "cracked_blocks",
+  "ingredient": "minecraft:stone",
+  "result": {
+    "id": "missingblockvariants:stone_cracked"
+  }
+}
