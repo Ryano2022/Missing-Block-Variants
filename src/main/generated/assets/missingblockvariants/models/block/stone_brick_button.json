@@ -1,6 +1,6 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/button",
   "textures": {
-    "all": "missingblockvariants:block/stone_brick_button"
+    "texture": "minecraft:block/stone_bricks"
   }
 }

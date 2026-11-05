@@ -7,9 +7,10 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.properties.BlockSetType;
+import net.minecraft.world.level.material.PushReaction;
 import ryano.missingblockvariants.MissingBlockVariants;
 
 import java.util.function.Function;
@@ -25,7 +26,7 @@ public class ModBlocks {
                     .requiresCorrectToolForDrops().sound(SoundType.STONE)));
 
     public static final Block STONE_WALL = registerBlock("stone_wall",
-            properties -> new Block(properties.strength(1.5f)
+            properties -> new WallBlock(properties.strength(1.5f)
                     .requiresCorrectToolForDrops().sound(SoundType.STONE)));
 
     // Smooth Stones
@@ -38,29 +39,38 @@ public class ModBlocks {
                     .requiresCorrectToolForDrops().sound(SoundType.STONE)));
 
     public static final Block SMOOTH_STONE_STAIRS = registerBlock("smooth_stone_stairs",
-            properties -> new Block(properties.strength(1.5f)
-                    .requiresCorrectToolForDrops().sound(SoundType.STONE)));
+            properties -> new StairBlock(Blocks.SMOOTH_STONE.defaultBlockState(), properties));
 
     public static final Block SMOOTH_STONE_WALL = registerBlock("smooth_stone_wall",
-            properties -> new Block(properties.strength(1.5f)
+            properties -> new WallBlock(properties.strength(1.5f)
                     .requiresCorrectToolForDrops().sound(SoundType.STONE)));
 
     public static final Block SMOOTH_STONE_PRESSURE_PLATE = registerBlock("smooth_stone_pressure_plate",
-            properties -> new Block(properties.strength(1.5f)
-                    .requiresCorrectToolForDrops().sound(SoundType.STONE)));
+            properties -> new PressurePlateBlock(BlockSetType.STONE, properties
+                    .noCollision()
+                    .forceSolidOn()
+                    .strength(0.5f)
+                    .pushReaction(PushReaction.POPPED)));
 
     public static final Block SMOOTH_STONE_BUTTON = registerBlock("smooth_stone_button",
-            properties -> new Block(properties.strength(1.5f)
-                    .requiresCorrectToolForDrops().sound(SoundType.STONE)));
+            properties -> new ButtonBlock(BlockSetType.STONE, 15, properties
+                    .noCollision()
+                    .strength(0.5f)
+                    .pushReaction(PushReaction.POPPED)));
 
     // Stone Bricks
     public static final Block STONE_BRICK_PRESSURE_PLATE = registerBlock("stone_brick_pressure_plate",
-            properties -> new Block(properties.strength(1.5f)
-                    .requiresCorrectToolForDrops().sound(SoundType.STONE)));
+            properties -> new PressurePlateBlock(BlockSetType.STONE, properties
+                    .noCollision()
+                    .forceSolidOn()
+                    .strength(0.5f)
+                    .pushReaction(PushReaction.POPPED)));
 
     public static final Block STONE_BRICK_BUTTON = registerBlock("stone_brick_button",
-            properties -> new Block(properties.strength(1.5f)
-                    .requiresCorrectToolForDrops().sound(SoundType.STONE)));
+            properties -> new ButtonBlock(BlockSetType.STONE, 25, properties
+                    .noCollision()
+                    .strength(0.5f)
+                    .pushReaction(PushReaction.POPPED)));
 
     // Mossy Stone Bricks
     public static final Block MOSSY_STONE_BRICKS_CRACKED = registerBlock("mossy_stone_bricks_cracked",
@@ -72,12 +82,17 @@ public class ModBlocks {
                     .requiresCorrectToolForDrops().sound(SoundType.STONE)));
 
     public static final Block MOSSY_STONE_BRICK_PRESSURE_PLATE = registerBlock("mossy_stone_brick_pressure_plate",
-            properties -> new Block(properties.strength(1.5f)
-                    .requiresCorrectToolForDrops().sound(SoundType.STONE)));
+            properties -> new PressurePlateBlock(BlockSetType.STONE, properties
+                    .noCollision()
+                    .forceSolidOn()
+                    .strength(0.5f)
+                    .pushReaction(PushReaction.POPPED)));
 
     public static final Block MOSSY_STONE_BRICK_BUTTON = registerBlock("mossy_stone_brick_button",
-            properties -> new Block(properties.strength(1.5f)
-                    .requiresCorrectToolForDrops().sound(SoundType.STONE)));
+            properties -> new ButtonBlock(BlockSetType.STONE, 25, properties
+                    .noCollision()
+                    .strength(0.5f)
+                    .pushReaction(PushReaction.POPPED)));
 
     private static Block registerBlock(String name, Function<BlockBehaviour.Properties, Block> function) {
         Block toRegister = function.apply(BlockBehaviour.Properties.of().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MissingBlockVariants.MOD_ID, name))));

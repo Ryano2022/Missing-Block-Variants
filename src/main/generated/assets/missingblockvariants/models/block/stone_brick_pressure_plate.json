@@ -1,6 +1,6 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/pressure_plate_up",
   "textures": {
-    "all": "missingblockvariants:block/stone_brick_pressure_plate"
+    "texture": "minecraft:block/stone_bricks"
   }
 }

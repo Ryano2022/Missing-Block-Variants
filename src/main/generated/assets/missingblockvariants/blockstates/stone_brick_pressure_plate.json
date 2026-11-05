@@ -1,7 +1,10 @@
 {
   "variants": {
-    "": {
+    "powered=false": {
       "model": "missingblockvariants:block/stone_brick_pressure_plate"
+    },
+    "powered=true": {
+      "model": "missingblockvariants:block/stone_brick_pressure_plate_down"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "missingblockvariants:block/smooth_stone_wall"
+    "all": "minecraft:block/mossy_stone_bricks"
   }
 }

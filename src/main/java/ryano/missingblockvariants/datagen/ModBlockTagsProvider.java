@@ -23,13 +23,11 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.getRK(ModBlocks.SMOOTH_STONE_CHISELED))
                 .add(ModBlocks.getRK(ModBlocks.SMOOTH_STONE_STAIRS))
                 .add(ModBlocks.getRK(ModBlocks.SMOOTH_STONE_WALL))
-                .add(ModBlocks.getRK(ModBlocks.SMOOTH_STONE_PRESSURE_PLATE))
-                .add(ModBlocks.getRK(ModBlocks.SMOOTH_STONE_BUTTON))
-                .add(ModBlocks.getRK(ModBlocks.STONE_BRICK_PRESSURE_PLATE))
-                .add(ModBlocks.getRK(ModBlocks.STONE_BRICK_BUTTON))
                 .add(ModBlocks.getRK(ModBlocks.MOSSY_STONE_BRICKS_CRACKED))
-                .add(ModBlocks.getRK(ModBlocks.MOSSY_STONE_BRICKS_CHISELED))
-                .add(ModBlocks.getRK(ModBlocks.MOSSY_STONE_BRICK_PRESSURE_PLATE))
-                .add(ModBlocks.getRK(ModBlocks.MOSSY_STONE_BRICK_BUTTON));
+                .add(ModBlocks.getRK(ModBlocks.MOSSY_STONE_BRICKS_CHISELED));
+
+        tag(BlockTags.WALLS)
+                .add(ModBlocks.getRK(ModBlocks.STONE_WALL))
+                .add(ModBlocks.getRK(ModBlocks.SMOOTH_STONE_WALL));
     }
 }

@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "missingblockvariants:block/smooth_stone_button"
+    "model": "missingblockvariants:block/smooth_stone_button_inventory"
   }
 }

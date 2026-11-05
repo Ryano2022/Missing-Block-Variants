@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "missingblockvariants:block/stone_brick_button"
+    "model": "missingblockvariants:block/stone_brick_button_inventory"
   }
 }
