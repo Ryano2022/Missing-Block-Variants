@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "missingblockvariants:block/packed_ice_bricks",
+    "side": "missingblockvariants:block/packed_ice_bricks",
+    "top": "missingblockvariants:block/packed_ice_bricks"
+  }
+}

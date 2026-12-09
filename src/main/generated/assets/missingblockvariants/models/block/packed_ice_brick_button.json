@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button",
+  "textures": {
+    "texture": "missingblockvariants:block/packed_ice_bricks"
+  }
+}

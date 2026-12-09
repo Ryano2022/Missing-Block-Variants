@@ -1,0 +1,24 @@
+{
+  "values": [
+    "missingblockvariants:smooth_stone_button",
+    "missingblockvariants:stone_brick_button",
+    "missingblockvariants:mossy_stone_brick_button",
+    "missingblockvariants:polished_granite_button",
+    "missingblockvariants:polished_diorite_button",
+    "missingblockvariants:polished_andesite_button",
+    "missingblockvariants:calcite_button",
+    "missingblockvariants:polished_calcite_button",
+    "missingblockvariants:polished_calcite_brick_button",
+    "missingblockvariants:snow_brick_button",
+    "missingblockvariants:packed_ice_brick_button",
+    "missingblockvariants:deepslate_button",
+    "missingblockvariants:smooth_sandstone_button",
+    "missingblockvariants:smooth_red_sandstone_button",
+    "missingblockvariants:prismarine_brick_button",
+    "missingblockvariants:dark_prismarine_button",
+    "missingblockvariants:netherrack_button",
+    "missingblockvariants:purpur_button",
+    "missingblockvariants:smooth_quartz_button",
+    "missingblockvariants:quartz_brick_button"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "#": "minecraft:netherrack"
+  },
+  "pattern": [
+    "##"
+  ],
+  "result": {
+    "id": "missingblockvariants:netherrack_pressure_plate"
+  }
+}

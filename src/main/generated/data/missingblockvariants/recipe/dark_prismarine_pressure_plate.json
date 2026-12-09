@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "#": "minecraft:dark_prismarine"
+  },
+  "pattern": [
+    "##"
+  ],
+  "result": {
+    "id": "missingblockvariants:dark_prismarine_pressure_plate"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "missingblockvariants:block/snow_bricks",
+    "side": "missingblockvariants:block/snow_bricks",
+    "top": "missingblockvariants:block/snow_bricks"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "#": "missingblockvariants:polished_calcite_bricks"
+  },
+  "pattern": [
+    "##"
+  ],
+  "result": {
+    "id": "missingblockvariants:polished_calcite_brick_pressure_plate"
+  }
+}

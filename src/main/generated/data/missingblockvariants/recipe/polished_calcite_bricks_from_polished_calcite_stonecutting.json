@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "missingblockvariants:polished_calcite",
+  "result": {
+    "id": "missingblockvariants:polished_calcite_bricks"
+  }
+}

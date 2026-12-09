@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "missingblockvariants:block/smooth_quartz_pressure_plate"
+    },
+    "powered=true": {
+      "model": "missingblockvariants:block/smooth_quartz_pressure_plate_down"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "missingblockvariants:block/packed_ice_brick_slab"
+    },
+    "type=double": {
+      "model": "missingblockvariants:block/packed_ice_bricks"
+    },
+    "type=top": {
+      "model": "missingblockvariants:block/packed_ice_brick_slab_top"
+    }
+  }
+}

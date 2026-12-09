@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button_inventory",
+  "textures": {
+    "texture": "missingblockvariants:block/polished_calcite"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "missingblockvariants:block/polished_calcite_slab"
+    },
+    "type=double": {
+      "model": "missingblockvariants:block/polished_calcite"
+    },
+    "type=top": {
+      "model": "missingblockvariants:block/polished_calcite_slab_top"
+    }
+  }
+}

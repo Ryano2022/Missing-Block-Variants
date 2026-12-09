@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "missingblockvariants:block/snow_brick_pressure_plate"
+    },
+    "powered=true": {
+      "model": "missingblockvariants:block/snow_brick_pressure_plate_down"
+    }
+  }
+}
