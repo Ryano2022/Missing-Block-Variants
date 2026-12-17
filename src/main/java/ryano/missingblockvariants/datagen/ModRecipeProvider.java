@@ -104,21 +104,30 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 cut(ModBlocks.MOSSY_STONE_BRICKS_CHISELED, Items.MOSSY_STONE_BRICKS);
 
                 // Granites
+                makePressurePlate(ModBlocks.GRANITE_PRESSURE_PLATE, Items.GRANITE);
+                makeButton(ModBlocks.GRANITE_BUTTON, Items.GRANITE);
                 makeWall(ModBlocks.POLISHED_GRANITE_WALL, Items.POLISHED_GRANITE);
                 makePressurePlate(ModBlocks.POLISHED_GRANITE_PRESSURE_PLATE, Items.POLISHED_GRANITE);
                 makeButton(ModBlocks.POLISHED_GRANITE_BUTTON, Items.POLISHED_GRANITE);
+                cut(ModBlocks.POLISHED_GRANITE_WALL, Items.GRANITE);
                 cut(ModBlocks.POLISHED_GRANITE_WALL, Items.POLISHED_GRANITE);
 
                 // Diorites
+                makePressurePlate(ModBlocks.DIORITE_PRESSURE_PLATE, Items.DIORITE);
+                makeButton(ModBlocks.DIORITE_BUTTON, Items.DIORITE);
                 makeWall(ModBlocks.POLISHED_DIORITE_WALL, Items.POLISHED_DIORITE);
                 makePressurePlate(ModBlocks.POLISHED_DIORITE_PRESSURE_PLATE, Items.POLISHED_DIORITE);
                 makeButton(ModBlocks.POLISHED_DIORITE_BUTTON, Items.POLISHED_DIORITE);
+                cut(ModBlocks.POLISHED_DIORITE_WALL, Items.DIORITE);
                 cut(ModBlocks.POLISHED_DIORITE_WALL, Items.POLISHED_DIORITE);
 
                 // Andesites
+                makePressurePlate(ModBlocks.ANDESITE_PRESSURE_PLATE, Items.ANDESITE);
+                makeButton(ModBlocks.ANDESITE_BUTTON, Items.GRANITE);
                 makeWall(ModBlocks.POLISHED_ANDESITE_WALL, Items.POLISHED_ANDESITE);
                 makePressurePlate(ModBlocks.POLISHED_ANDESITE_PRESSURE_PLATE, Items.POLISHED_ANDESITE);
                 makeButton(ModBlocks.POLISHED_ANDESITE_BUTTON, Items.POLISHED_ANDESITE);
+                cut(ModBlocks.POLISHED_ANDESITE_WALL, Items.ANDESITE);
                 cut(ModBlocks.POLISHED_ANDESITE_WALL, Items.POLISHED_ANDESITE);
 
                 // Calcites
@@ -144,19 +153,29 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 makePressurePlate(ModBlocks.POLISHED_CALCITE_PRESSURE_PLATE, ModBlocks.POLISHED_CALCITE);
                 makeButton(ModBlocks.POLISHED_CALCITE_BUTTON, ModBlocks.POLISHED_CALCITE);
                 cut(ModBlocks.POLISHED_CALCITE, Items.CALCITE);
+                cut(ModBlocks.POLISHED_CALCITE_STAIRS, Items.CALCITE);
+                cut(ModBlocks.POLISHED_CALCITE_SLAB, Items.CALCITE, 2);
+                cut(ModBlocks.POLISHED_CALCITE_WALL, Items.CALCITE);
                 cut(ModBlocks.POLISHED_CALCITE_STAIRS, ModBlocks.POLISHED_CALCITE);
                 cut(ModBlocks.POLISHED_CALCITE_SLAB, ModBlocks.POLISHED_CALCITE, 2);
                 cut(ModBlocks.POLISHED_CALCITE_WALL, ModBlocks.POLISHED_CALCITE);
 
                 bricksBuilder(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_CALCITE_BRICKS, Ingredient.of(ModBlocks.POLISHED_CALCITE))
-                        .unlockedBy(getHasName(ModBlocks.POLISHED_CALCITE), has(ModBlocks.POLISHED_CALCITE))
+                        .unlockedBy(getHasName(Items.CALCITE), has(Items.CALCITE))
                         .save(output);
                 makeStairs(ModBlocks.POLISHED_CALCITE_BRICK_STAIRS, ModBlocks.POLISHED_CALCITE_BRICKS);
                 makeSlab(ModBlocks.POLISHED_CALCITE_BRICK_SLAB, ModBlocks.POLISHED_CALCITE_BRICKS);
                 makeWall(ModBlocks.POLISHED_CALCITE_BRICK_WALL, ModBlocks.POLISHED_CALCITE_BRICKS);
                 makePressurePlate(ModBlocks.POLISHED_CALCITE_BRICK_PRESSURE_PLATE, ModBlocks.POLISHED_CALCITE_BRICKS);
                 makeButton(ModBlocks.POLISHED_CALCITE_BRICK_BUTTON, ModBlocks.POLISHED_CALCITE_BRICKS);
+                cut(ModBlocks.POLISHED_CALCITE_BRICKS, Items.CALCITE);
+                cut(ModBlocks.POLISHED_CALCITE_BRICK_STAIRS, Items.CALCITE);
+                cut(ModBlocks.POLISHED_CALCITE_BRICK_SLAB, Items.CALCITE, 2);
+                cut(ModBlocks.POLISHED_CALCITE_BRICK_WALL, Items.CALCITE);
                 cut(ModBlocks.POLISHED_CALCITE_BRICKS, ModBlocks.POLISHED_CALCITE);
+                cut(ModBlocks.POLISHED_CALCITE_BRICK_STAIRS, ModBlocks.POLISHED_CALCITE);
+                cut(ModBlocks.POLISHED_CALCITE_BRICK_SLAB, ModBlocks.POLISHED_CALCITE, 2);
+                cut(ModBlocks.POLISHED_CALCITE_BRICK_WALL, ModBlocks.POLISHED_CALCITE);
                 cut(ModBlocks.POLISHED_CALCITE_BRICK_STAIRS, ModBlocks.POLISHED_CALCITE_BRICKS);
                 cut(ModBlocks.POLISHED_CALCITE_BRICK_SLAB, ModBlocks.POLISHED_CALCITE_BRICKS, 2);
                 cut(ModBlocks.POLISHED_CALCITE_BRICK_WALL, ModBlocks.POLISHED_CALCITE_BRICKS);

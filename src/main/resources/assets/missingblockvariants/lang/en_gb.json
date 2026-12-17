@@ -1,9 +1,12 @@
 {
+  "block.missingblockvariants.stone_chiseled": "Chiselled Stone",
+  "block.missingblockvariants.smooth_stone_chiseled": "Chiselled Smooth Stone",
+  "block.missingblockvariants.mossy_stone_bricks_chiseled": "Chiselled Mossy Stone Bricks",
   "block.missingblockvariants.packed_ice_bricks": "Compressed Ice Bricks",
   "block.missingblockvariants.packed_ice_brick_stairs": "Compressed Ice Brick Stairs",
   "block.missingblockvariants.packed_ice_brick_slab": "Compressed Ice Brick Slab",
   "block.missingblockvariants.packed_ice_brick_wall": "Compressed Ice Brick Wall",
   "block.missingblockvariants.packed_ice_brick_pressure_plate": "Compressed Ice Brick Pressure Plate",
   "block.missingblockvariants.packed_ice_brick_button": "Compressed Ice Brick Button",
-  "block.missingblockvariants.packed_ice_chiseled": "Chiseled Compressed Ice"
+  "block.missingblockvariants.packed_ice_chiseled": "Chiselled Compressed Ice"
 }

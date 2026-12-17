@@ -44,16 +44,22 @@ public class ModBlockLootTableProvider extends FabricBlockLootSubProvider {
         dropSelf(ModBlocks.MOSSY_STONE_BRICK_BUTTON);
 
         // Granites
+        dropSelf(ModBlocks.GRANITE_PRESSURE_PLATE);
+        dropSelf(ModBlocks.GRANITE_BUTTON);
         dropSelf(ModBlocks.POLISHED_GRANITE_WALL);
         dropSelf(ModBlocks.POLISHED_GRANITE_PRESSURE_PLATE);
         dropSelf(ModBlocks.POLISHED_GRANITE_BUTTON);
 
         // Diorites
+        dropSelf(ModBlocks.DIORITE_PRESSURE_PLATE);
+        dropSelf(ModBlocks.DIORITE_BUTTON);
         dropSelf(ModBlocks.POLISHED_DIORITE_WALL);
         dropSelf(ModBlocks.POLISHED_DIORITE_PRESSURE_PLATE);
         dropSelf(ModBlocks.POLISHED_DIORITE_BUTTON);
 
         // Andesites
+        dropSelf(ModBlocks.ANDESITE_PRESSURE_PLATE);
+        dropSelf(ModBlocks.ANDESITE_BUTTON);
         dropSelf(ModBlocks.POLISHED_ANDESITE_WALL);
         dropSelf(ModBlocks.POLISHED_ANDESITE_PRESSURE_PLATE);
         dropSelf(ModBlocks.POLISHED_ANDESITE_BUTTON);

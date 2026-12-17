@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "#": "minecraft:andesite"
+  },
+  "pattern": [
+    "##"
+  ],
+  "result": {
+    "id": "missingblockvariants:andesite_pressure_plate"
+  }
+}

@@ -41,16 +41,22 @@ public class ModBlocks {
     public static final Block MOSSY_STONE_BRICK_BUTTON = newButton("mossy_stone_brick", SoundType.STONE, 25);
 
     // Granites
+    public static final Block GRANITE_PRESSURE_PLATE = newPressurePlate("granite");
+    public static final Block GRANITE_BUTTON = newButton("granite", SoundType.STONE);
     public static final Block POLISHED_GRANITE_WALL = newWall("polished_granite", SoundType.STONE);
     public static final Block POLISHED_GRANITE_PRESSURE_PLATE = newPressurePlate("polished_granite");
     public static final Block POLISHED_GRANITE_BUTTON = newButton("polished_granite", SoundType.STONE);
 
     // Diorites
+    public static final Block DIORITE_PRESSURE_PLATE = newPressurePlate("diorite");
+    public static final Block DIORITE_BUTTON = newButton("diorite", SoundType.STONE);
     public static final Block POLISHED_DIORITE_WALL = newWall("polished_diorite", SoundType.STONE);
     public static final Block POLISHED_DIORITE_PRESSURE_PLATE = newPressurePlate("polished_diorite");
     public static final Block POLISHED_DIORITE_BUTTON = newButton("polished_diorite", SoundType.STONE);
 
     // Andesites
+    public static final Block ANDESITE_PRESSURE_PLATE = newPressurePlate("andesite");
+    public static final Block ANDESITE_BUTTON = newButton("andesite", SoundType.STONE);
     public static final Block POLISHED_ANDESITE_WALL = newWall("polished_andesite", SoundType.STONE);
     public static final Block POLISHED_ANDESITE_PRESSURE_PLATE = newPressurePlate("polished_andesite");
     public static final Block POLISHED_ANDESITE_BUTTON = newButton("polished_andesite", SoundType.STONE);

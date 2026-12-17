@@ -43,18 +43,30 @@ public class ModModelProvider extends FabricModelProvider {
                 .button(ModBlocks.MOSSY_STONE_BRICK_BUTTON);
 
         // Granites
+        blockModelGenerators.family(Blocks.GRANITE)
+                .pressurePlate(ModBlocks.GRANITE_PRESSURE_PLATE)
+                .button(ModBlocks.GRANITE_BUTTON);
+
         blockModelGenerators.family(Blocks.POLISHED_GRANITE)
                 .wall(ModBlocks.POLISHED_GRANITE_WALL)
                 .pressurePlate(ModBlocks.POLISHED_GRANITE_PRESSURE_PLATE)
                 .button(ModBlocks.POLISHED_GRANITE_BUTTON);
 
         // Diorites
+        blockModelGenerators.family(Blocks.DIORITE)
+                .pressurePlate(ModBlocks.DIORITE_PRESSURE_PLATE)
+                .button(ModBlocks.DIORITE_BUTTON);
+
         blockModelGenerators.family(Blocks.POLISHED_DIORITE)
                 .wall(ModBlocks.POLISHED_DIORITE_WALL)
                 .pressurePlate(ModBlocks.POLISHED_DIORITE_PRESSURE_PLATE)
                 .button(ModBlocks.POLISHED_DIORITE_BUTTON);
 
         // Andesites
+        blockModelGenerators.family(Blocks.ANDESITE)
+                .pressurePlate(ModBlocks.ANDESITE_PRESSURE_PLATE)
+                .button(ModBlocks.ANDESITE_BUTTON);
+
         blockModelGenerators.family(Blocks.POLISHED_ANDESITE)
                 .wall(ModBlocks.POLISHED_ANDESITE_WALL)
                 .pressurePlate(ModBlocks.POLISHED_ANDESITE_PRESSURE_PLATE)

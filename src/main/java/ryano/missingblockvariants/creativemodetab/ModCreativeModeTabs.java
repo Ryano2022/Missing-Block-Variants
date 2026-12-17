@@ -41,16 +41,22 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.MOSSY_STONE_BRICK_BUTTON);
 
                         // Granites
+                        output.accept(ModBlocks.GRANITE_PRESSURE_PLATE);
+                        output.accept(ModBlocks.GRANITE_BUTTON);
                         output.accept(ModBlocks.POLISHED_GRANITE_WALL);
                         output.accept(ModBlocks.POLISHED_GRANITE_PRESSURE_PLATE);
                         output.accept(ModBlocks.POLISHED_GRANITE_BUTTON);
 
                         // Diorites
+                        output.accept(ModBlocks.DIORITE_PRESSURE_PLATE);
+                        output.accept(ModBlocks.DIORITE_BUTTON);
                         output.accept(ModBlocks.POLISHED_DIORITE_WALL);
                         output.accept(ModBlocks.POLISHED_DIORITE_PRESSURE_PLATE);
                         output.accept(ModBlocks.POLISHED_DIORITE_BUTTON);
 
                         // Andesites
+                        output.accept(ModBlocks.ANDESITE_PRESSURE_PLATE);
+                        output.accept(ModBlocks.ANDESITE_BUTTON);
                         output.accept(ModBlocks.POLISHED_ANDESITE_WALL);
                         output.accept(ModBlocks.POLISHED_ANDESITE_PRESSURE_PLATE);
                         output.accept(ModBlocks.POLISHED_ANDESITE_BUTTON);
