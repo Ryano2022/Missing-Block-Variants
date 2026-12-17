@@ -3,7 +3,7 @@
 	"id": "missingblockvariants",
 	"version": "${version}",
 	"name": "Missing Block Variants",
-	"description": "This mod adds missing variants of blocks like chiseled, cracked, etc.",
+	"description": "This mod adds missing variants of blocks like stairs, slabs, walls, and a few chiseled, cracked, etc.",
 	"authors": [
 		"Ryano"
 	],
