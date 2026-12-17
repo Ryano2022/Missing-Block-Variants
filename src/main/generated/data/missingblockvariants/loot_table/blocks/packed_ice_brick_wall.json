@@ -8,7 +8,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "missingblockvariants:packed_ice_brick_wall"
+          "name": "minecraft:packed_ice_brick_wall"
         }
       ],
       "rolls": 1

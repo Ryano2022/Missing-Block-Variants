@@ -131,11 +131,14 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 cut(ModBlocks.POLISHED_ANDESITE_WALL, Items.POLISHED_ANDESITE);
 
                 // Calcites
+                /*
                 makeStairs(ModBlocks.CALCITE_STAIRS, Items.CALCITE);
                 makeSlab(ModBlocks.CALCITE_SLAB, Items.CALCITE);
                 makeWall(ModBlocks.CALCITE_WALL, Items.CALCITE);
+                 */
                 makePressurePlate(ModBlocks.CALCITE_PRESSURE_PLATE, Items.CALCITE);
                 makeButton(ModBlocks.CALCITE_BUTTON, Items.CALCITE);
+                /*
                 pillarBuilder(RecipeCategory.BUILDING_BLOCKS, ModBlocks.CALCITE_PILLAR, Ingredient.of(Items.CALCITE))
                         .unlockedBy(getHasName(Items.CALCITE), has(Items.CALCITE))
                         .save(output);
@@ -143,15 +146,16 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 cut(ModBlocks.CALCITE_SLAB, Items.CALCITE, 2);
                 cut(ModBlocks.CALCITE_WALL, Items.CALCITE);
                 cut(ModBlocks.CALCITE_PILLAR, Items.CALCITE);
-
                 polishedBuilder(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_CALCITE, Ingredient.of(Items.CALCITE))
                         .unlockedBy(getHasName(Items.CALCITE), has(Items.CALCITE))
                         .save(output);
                 makeStairs(ModBlocks.POLISHED_CALCITE_STAIRS, ModBlocks.POLISHED_CALCITE);
                 makeSlab(ModBlocks.POLISHED_CALCITE_SLAB, ModBlocks.POLISHED_CALCITE);
                 makeWall(ModBlocks.POLISHED_CALCITE_WALL, ModBlocks.POLISHED_CALCITE);
-                makePressurePlate(ModBlocks.POLISHED_CALCITE_PRESSURE_PLATE, ModBlocks.POLISHED_CALCITE);
-                makeButton(ModBlocks.POLISHED_CALCITE_BUTTON, ModBlocks.POLISHED_CALCITE);
+                */
+                makePressurePlate(ModBlocks.POLISHED_CALCITE_PRESSURE_PLATE, Items.POLISHED_CALCITE);
+                makeButton(ModBlocks.POLISHED_CALCITE_BUTTON, Items.POLISHED_CALCITE);
+                /*
                 cut(ModBlocks.POLISHED_CALCITE, Items.CALCITE);
                 cut(ModBlocks.POLISHED_CALCITE_STAIRS, Items.CALCITE);
                 cut(ModBlocks.POLISHED_CALCITE_SLAB, Items.CALCITE, 2);
@@ -159,15 +163,16 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 cut(ModBlocks.POLISHED_CALCITE_STAIRS, ModBlocks.POLISHED_CALCITE);
                 cut(ModBlocks.POLISHED_CALCITE_SLAB, ModBlocks.POLISHED_CALCITE, 2);
                 cut(ModBlocks.POLISHED_CALCITE_WALL, ModBlocks.POLISHED_CALCITE);
-
                 bricksBuilder(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_CALCITE_BRICKS, Ingredient.of(ModBlocks.POLISHED_CALCITE))
-                        .unlockedBy(getHasName(Items.CALCITE), has(Items.CALCITE))
+                        .unlockedBy(getHasName(ModBlocks.POLISHED_CALCITE), has(ModBlocks.POLISHED_CALCITE))
                         .save(output);
                 makeStairs(ModBlocks.POLISHED_CALCITE_BRICK_STAIRS, ModBlocks.POLISHED_CALCITE_BRICKS);
                 makeSlab(ModBlocks.POLISHED_CALCITE_BRICK_SLAB, ModBlocks.POLISHED_CALCITE_BRICKS);
                 makeWall(ModBlocks.POLISHED_CALCITE_BRICK_WALL, ModBlocks.POLISHED_CALCITE_BRICKS);
-                makePressurePlate(ModBlocks.POLISHED_CALCITE_BRICK_PRESSURE_PLATE, ModBlocks.POLISHED_CALCITE_BRICKS);
-                makeButton(ModBlocks.POLISHED_CALCITE_BRICK_BUTTON, ModBlocks.POLISHED_CALCITE_BRICKS);
+                */
+                makePressurePlate(ModBlocks.POLISHED_CALCITE_BRICK_PRESSURE_PLATE, Items.POLISHED_CALCITE_BRICKS);
+                makeButton(ModBlocks.POLISHED_CALCITE_BRICK_BUTTON, Items.POLISHED_CALCITE_BRICKS);
+                /*
                 cut(ModBlocks.POLISHED_CALCITE_BRICKS, Items.CALCITE);
                 cut(ModBlocks.POLISHED_CALCITE_BRICK_STAIRS, Items.CALCITE);
                 cut(ModBlocks.POLISHED_CALCITE_BRICK_SLAB, Items.CALCITE, 2);
@@ -179,18 +184,22 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 cut(ModBlocks.POLISHED_CALCITE_BRICK_STAIRS, ModBlocks.POLISHED_CALCITE_BRICKS);
                 cut(ModBlocks.POLISHED_CALCITE_BRICK_SLAB, ModBlocks.POLISHED_CALCITE_BRICKS, 2);
                 cut(ModBlocks.POLISHED_CALCITE_BRICK_WALL, ModBlocks.POLISHED_CALCITE_BRICKS);
+                */
 
                 // Snows
+                /*
                 bricksBuilder(RecipeCategory.BUILDING_BLOCKS, ModBlocks.SNOW_BRICKS, Ingredient.of(Items.SNOW_BLOCK))
                         .unlockedBy(getHasName(Items.SNOW_BLOCK), has(Items.SNOW_BLOCK))
                         .save(output);
                 makeStairs(ModBlocks.SNOW_BRICK_STAIRS, ModBlocks.SNOW_BRICKS);
                 makeSlab(ModBlocks.SNOW_BRICK_SLAB, ModBlocks.SNOW_BRICKS);
                 makeWall(ModBlocks.SNOW_BRICK_WALL, ModBlocks.SNOW_BRICKS);
-                makePressurePlate(ModBlocks.SNOW_BRICK_PRESSURE_PLATE, ModBlocks.SNOW_BRICKS);
-                makeButton(ModBlocks.SNOW_BRICK_BUTTON, ModBlocks.SNOW_BRICKS);
+                */
+                makePressurePlate(ModBlocks.SNOW_BRICK_PRESSURE_PLATE, Items.SNOW_BRICKS);
+                makeButton(ModBlocks.SNOW_BRICK_BUTTON, Items.SNOW_BRICKS);
 
                 // Ices
+                /*
                 bricksBuilder(RecipeCategory.BUILDING_BLOCKS, ModBlocks.PACKED_ICE_BRICKS, Ingredient.of(Items.PACKED_ICE))
                         .unlockedBy(getHasName(Items.PACKED_ICE), has(Items.PACKED_ICE))
                         .save(output);
@@ -200,8 +209,9 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 makeStairs(ModBlocks.PACKED_ICE_BRICK_STAIRS, ModBlocks.PACKED_ICE_BRICKS);
                 makeSlab(ModBlocks.PACKED_ICE_BRICK_SLAB, ModBlocks.PACKED_ICE_BRICKS);
                 makeWall(ModBlocks.PACKED_ICE_BRICK_WALL, ModBlocks.PACKED_ICE_BRICKS);
-                makePressurePlate(ModBlocks.PACKED_ICE_BRICK_PRESSURE_PLATE, ModBlocks.PACKED_ICE_BRICKS);
-                makeButton(ModBlocks.PACKED_ICE_BRICK_BUTTON, ModBlocks.PACKED_ICE_BRICKS);
+                */
+                makePressurePlate(ModBlocks.PACKED_ICE_BRICK_PRESSURE_PLATE, Items.PACKED_ICE_BRICKS);
+                makeButton(ModBlocks.PACKED_ICE_BRICK_BUTTON, Items.PACKED_ICE_BRICKS);
 
                 // Deepslates
                 makeStairs(ModBlocks.DEEPSLATE_STAIRS, Items.DEEPSLATE);

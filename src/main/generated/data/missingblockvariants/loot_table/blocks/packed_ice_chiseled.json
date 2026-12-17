@@ -8,7 +8,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "missingblockvariants:packed_ice_chiseled"
+          "name": "minecraft:chiseled_packed_ice"
         }
       ],
       "rolls": 1

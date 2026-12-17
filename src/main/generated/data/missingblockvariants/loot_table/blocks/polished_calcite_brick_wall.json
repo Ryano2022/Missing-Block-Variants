@@ -8,7 +8,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "missingblockvariants:polished_calcite_brick_wall"
+          "name": "minecraft:polished_calcite_brick_wall"
         }
       ],
       "rolls": 1

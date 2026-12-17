@@ -5,7 +5,7 @@
       "conditions": {
         "items": [
           {
-            "items": "missingblockvariants:polished_calcite_bricks"
+            "items": "minecraft:polished_calcite_bricks"
           }
         ]
       },

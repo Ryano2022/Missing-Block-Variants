@@ -2,7 +2,7 @@
   "type": "minecraft:crafting_shapeless",
   "category": "redstone",
   "ingredients": [
-    "missingblockvariants:polished_calcite_bricks"
+    "minecraft:polished_calcite_bricks"
   ],
   "result": {
     "id": "missingblockvariants:polished_calcite_brick_button"

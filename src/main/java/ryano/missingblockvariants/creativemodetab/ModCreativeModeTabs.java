@@ -62,41 +62,20 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.POLISHED_ANDESITE_BUTTON);
 
                         // Calcites
-                        output.accept(ModBlocks.CALCITE_STAIRS);
-                        output.accept(ModBlocks.CALCITE_SLAB);
-                        output.accept(ModBlocks.CALCITE_WALL);
                         output.accept(ModBlocks.CALCITE_PRESSURE_PLATE);
                         output.accept(ModBlocks.CALCITE_BUTTON);
-                        output.accept(ModBlocks.CALCITE_PILLAR);
 
-                        output.accept(ModBlocks.POLISHED_CALCITE);
-                        output.accept(ModBlocks.POLISHED_CALCITE_STAIRS);
-                        output.accept(ModBlocks.POLISHED_CALCITE_SLAB);
-                        output.accept(ModBlocks.POLISHED_CALCITE_WALL);
                         output.accept(ModBlocks.POLISHED_CALCITE_PRESSURE_PLATE);
                         output.accept(ModBlocks.POLISHED_CALCITE_BUTTON);
 
-                        output.accept(ModBlocks.POLISHED_CALCITE_BRICKS);
-                        output.accept(ModBlocks.POLISHED_CALCITE_BRICK_STAIRS);
-                        output.accept(ModBlocks.POLISHED_CALCITE_BRICK_SLAB);
-                        output.accept(ModBlocks.POLISHED_CALCITE_BRICK_WALL);
                         output.accept(ModBlocks.POLISHED_CALCITE_BRICK_PRESSURE_PLATE);
                         output.accept(ModBlocks.POLISHED_CALCITE_BRICK_BUTTON);
 
                         // Snows
-                        output.accept(ModBlocks.SNOW_BRICKS);
-                        output.accept(ModBlocks.SNOW_BRICK_STAIRS);
-                        output.accept(ModBlocks.SNOW_BRICK_SLAB);
-                        output.accept(ModBlocks.SNOW_BRICK_WALL);
                         output.accept(ModBlocks.SNOW_BRICK_PRESSURE_PLATE);
                         output.accept(ModBlocks.SNOW_BRICK_BUTTON);
 
                         // Ices
-                        output.accept(ModBlocks.PACKED_ICE_CHISELED);
-                        output.accept(ModBlocks.PACKED_ICE_BRICKS);
-                        output.accept(ModBlocks.PACKED_ICE_BRICK_STAIRS);
-                        output.accept(ModBlocks.PACKED_ICE_BRICK_SLAB);
-                        output.accept(ModBlocks.PACKED_ICE_BRICK_WALL);
                         output.accept(ModBlocks.PACKED_ICE_BRICK_PRESSURE_PLATE);
                         output.accept(ModBlocks.PACKED_ICE_BRICK_BUTTON);
 

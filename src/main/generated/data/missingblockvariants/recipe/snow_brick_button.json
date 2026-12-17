@@ -2,7 +2,7 @@
   "type": "minecraft:crafting_shapeless",
   "category": "redstone",
   "ingredients": [
-    "missingblockvariants:snow_bricks"
+    "minecraft:snow_bricks"
   ],
   "result": {
     "id": "missingblockvariants:snow_brick_button"

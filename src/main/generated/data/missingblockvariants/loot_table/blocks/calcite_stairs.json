@@ -8,7 +8,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "missingblockvariants:calcite_stairs"
+          "name": "minecraft:calcite_stairs"
         }
       ],
       "rolls": 1

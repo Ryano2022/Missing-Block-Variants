@@ -8,7 +8,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "missingblockvariants:snow_bricks"
+          "name": "minecraft:snow_bricks"
         }
       ],
       "rolls": 1

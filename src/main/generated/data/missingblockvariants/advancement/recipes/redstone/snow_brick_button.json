@@ -5,7 +5,7 @@
       "conditions": {
         "items": [
           {
-            "items": "missingblockvariants:snow_bricks"
+            "items": "minecraft:snow_bricks"
           }
         ]
       },

@@ -2,7 +2,7 @@
   "type": "minecraft:crafting_shapeless",
   "category": "redstone",
   "ingredients": [
-    "missingblockvariants:packed_ice_bricks"
+    "minecraft:packed_ice_bricks"
   ],
   "result": {
     "id": "missingblockvariants:packed_ice_brick_button"

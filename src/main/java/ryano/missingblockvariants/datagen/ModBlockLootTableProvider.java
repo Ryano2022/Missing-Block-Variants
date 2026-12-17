@@ -4,6 +4,7 @@ import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricBlockLootSubProvider;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
 import ryano.missingblockvariants.block.ModBlocks;
 
 import java.util.concurrent.CompletableFuture;
@@ -65,41 +66,41 @@ public class ModBlockLootTableProvider extends FabricBlockLootSubProvider {
         dropSelf(ModBlocks.POLISHED_ANDESITE_BUTTON);
 
         // Calcites
-        dropSelf(ModBlocks.CALCITE_STAIRS);
-        dropSlab(ModBlocks.CALCITE_SLAB);
-        dropSelf(ModBlocks.CALCITE_WALL);
+        dropOther(ModBlocks.CALCITE_STAIRS, Blocks.CALCITE_STAIRS);
+        dropOther(ModBlocks.CALCITE_SLAB, Blocks.CALCITE_SLAB);
+        dropOther(ModBlocks.CALCITE_WALL, Blocks.CALCITE_WALL);
         dropSelf(ModBlocks.CALCITE_PRESSURE_PLATE);
         dropSelf(ModBlocks.CALCITE_BUTTON);
-        dropSelf(ModBlocks.CALCITE_PILLAR);
+        dropOther(ModBlocks.CALCITE_PILLAR, Blocks.CALCITE_PILLAR);
 
-        dropSelf(ModBlocks.POLISHED_CALCITE);
-        dropSelf(ModBlocks.POLISHED_CALCITE_STAIRS);
-        dropSlab(ModBlocks.POLISHED_CALCITE_SLAB);
-        dropSelf(ModBlocks.POLISHED_CALCITE_WALL);
+        dropOther(ModBlocks.POLISHED_CALCITE, Blocks.POLISHED_CALCITE);
+        dropOther(ModBlocks.POLISHED_CALCITE_STAIRS, Blocks.POLISHED_CALCITE_STAIRS);
+        dropOther(ModBlocks.POLISHED_CALCITE_SLAB, Blocks.POLISHED_CALCITE_SLAB);
+        dropOther(ModBlocks.POLISHED_CALCITE_WALL, Blocks.POLISHED_CALCITE_WALL);
         dropSelf(ModBlocks.POLISHED_CALCITE_PRESSURE_PLATE);
         dropSelf(ModBlocks.POLISHED_CALCITE_BUTTON);
 
-        dropSelf(ModBlocks.POLISHED_CALCITE_BRICKS);
-        dropSelf(ModBlocks.POLISHED_CALCITE_BRICK_STAIRS);
-        dropSlab(ModBlocks.POLISHED_CALCITE_BRICK_SLAB);
-        dropSelf(ModBlocks.POLISHED_CALCITE_BRICK_WALL);
+        dropOther(ModBlocks.POLISHED_CALCITE_BRICKS, Blocks.POLISHED_CALCITE_BRICKS);
+        dropOther(ModBlocks.POLISHED_CALCITE_BRICK_STAIRS, Blocks.POLISHED_CALCITE_BRICK_STAIRS);
+        dropOther(ModBlocks.POLISHED_CALCITE_BRICK_SLAB, Blocks.POLISHED_CALCITE_BRICK_SLAB);
+        dropOther(ModBlocks.POLISHED_CALCITE_BRICK_WALL, Blocks.POLISHED_CALCITE_BRICK_WALL);
         dropSelf(ModBlocks.POLISHED_CALCITE_BRICK_PRESSURE_PLATE);
         dropSelf(ModBlocks.POLISHED_CALCITE_BRICK_BUTTON);
 
         // Snows
-        dropSelf(ModBlocks.SNOW_BRICKS);
-        dropSelf(ModBlocks.SNOW_BRICK_STAIRS);
-        dropSlab(ModBlocks.SNOW_BRICK_SLAB);
-        dropSelf(ModBlocks.SNOW_BRICK_WALL);
+        dropOther(ModBlocks.SNOW_BRICKS, Blocks.SNOW_BRICKS);
+        dropOther(ModBlocks.SNOW_BRICK_STAIRS, Blocks.SNOW_BRICK_STAIRS);
+        dropOther(ModBlocks.SNOW_BRICK_SLAB, Blocks.SNOW_BRICK_SLAB);
+        dropOther(ModBlocks.SNOW_BRICK_WALL, Blocks.SNOW_BRICK_WALL);
         dropSelf(ModBlocks.SNOW_BRICK_PRESSURE_PLATE);
         dropSelf(ModBlocks.SNOW_BRICK_BUTTON);
 
         // Ices
-        dropSelf(ModBlocks.PACKED_ICE_CHISELED);
-        dropSelf(ModBlocks.PACKED_ICE_BRICKS);
-        dropSelf(ModBlocks.PACKED_ICE_BRICK_STAIRS);
-        dropSlab(ModBlocks.PACKED_ICE_BRICK_SLAB);
-        dropSelf(ModBlocks.PACKED_ICE_BRICK_WALL);
+        dropOther(ModBlocks.PACKED_ICE_CHISELED, Blocks.CHISELED_PACKED_ICE);
+        dropOther(ModBlocks.PACKED_ICE_BRICKS, Blocks.PACKED_ICE_BRICKS);
+        dropOther(ModBlocks.PACKED_ICE_BRICK_STAIRS, Blocks.PACKED_ICE_BRICK_STAIRS);
+        dropOther(ModBlocks.PACKED_ICE_BRICK_SLAB, Blocks.PACKED_ICE_BRICK_SLAB);
+        dropOther(ModBlocks.PACKED_ICE_BRICK_WALL, Blocks.PACKED_ICE_BRICK_WALL);
         dropSelf(ModBlocks.PACKED_ICE_BRICK_PRESSURE_PLATE);
         dropSelf(ModBlocks.PACKED_ICE_BRICK_BUTTON);
 

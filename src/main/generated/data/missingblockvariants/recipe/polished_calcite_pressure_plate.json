@@ -2,7 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "redstone",
   "key": {
-    "#": "missingblockvariants:polished_calcite"
+    "#": "minecraft:polished_calcite"
   },
   "pattern": [
     "##"
